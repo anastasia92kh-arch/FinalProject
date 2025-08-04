@@ -1,0 +1,94 @@
+[
+    {
+        "Address": "Avenida Serpa Pinto 1",
+        "Accessories": [
+            {
+            "Name": "Ring #1",
+            "Metal": "gold",
+            "Weight": 10,
+            "Price": 550
+            },
+            {
+            "Name": "Neckles #1",
+            "Metal": "silver",
+            "Weight": 20,
+            "Price": 10
+            },
+            {
+            "Name": "Earrings #1",
+            "Metal": "gold",
+            "Weight": 16,
+            "Price": 370
+            },
+            {
+            "Name": "Amethyst Ring",
+            "Metal": "gold",
+            "Weight": 6,
+            "Price": 250
+            }
+        ]
+    },
+    {
+        "Address": "Avenida da Republica 200",
+        "Accessories": [
+            {
+            "Name": "Ring #1",
+            "Metal": "silver",
+            "Weight": 5,
+            "Price": 20
+            },
+            {
+            "Name": "Ring #2",
+            "Metal": "gold",
+            "Weight": 10,
+            "Price": 100
+            },
+            {
+            "Name": "Ring #3",
+            "Metal": "platinum",
+            "Weight": 5,
+            "Price": 200
+            }
+        ]
+    },
+    {
+        "Address": "Rua Godinho 77",
+        "Accessories": [
+            {
+            "Name": "Earrings #1",
+            "Metal": "gold",
+            "Weight": 25,
+            "Price": 120
+            },
+            {
+            "Name": "Neckles #1",
+            "Metal": "platinum",
+            "Weight": 8,
+            "Price": 300
+            },
+            {
+            "Name": "Ring of Power",
+            "Metal": "platinum",
+            "Weight": 20,
+            "Price": 200
+            }
+        ]
+    },
+    {
+        "Address": "Rua Dr Goncalo de Araujo 1",
+        "Accessories": [
+            {
+            "Name": "Kids Spoon",
+            "Metal": "silver",
+            "Weight": 30,
+            "Price": 135
+            },
+            {
+            "Name": "Jewelry box",
+            "Metal": "silver",
+            "Weight": 200,
+            "Price": 245
+            }
+        ]
+    }
+]

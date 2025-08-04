@@ -1,0 +1,28 @@
+[
+  {
+    "Address": "address 1",
+    "Catalog": [
+      {
+        "Metal": "gold",
+        "Count": 2
+      },
+      {
+        "Metal": "metal",
+        "Count": 1
+      }
+    ]
+  },
+  {
+    "Address": "address 2",
+    "Catalog": [
+      {
+        "Metal": "silver",
+        "Count": 2
+      },
+      {
+        "Metal": "metal",
+        "Count": 2
+      }
+    ]
+  }
+]

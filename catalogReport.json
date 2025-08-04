@@ -1,0 +1,54 @@
+[
+  {
+    "Address": "Avenida Serpa Pinto 1",
+    "Catalog": [
+      {
+        "Metal": "gold",
+        "Count": 3
+      },
+      {
+        "Metal": "silver",
+        "Count": 1
+      }
+    ]
+  },
+  {
+    "Address": "Avenida da Republica 200",
+    "Catalog": [
+      {
+        "Metal": "silver",
+        "Count": 1
+      },
+      {
+        "Metal": "gold",
+        "Count": 1
+      },
+      {
+        "Metal": "platinum",
+        "Count": 1
+      }
+    ]
+  },
+  {
+    "Address": "Rua Godinho 77",
+    "Catalog": [
+      {
+        "Metal": "gold",
+        "Count": 1
+      },
+      {
+        "Metal": "platinum",
+        "Count": 2
+      }
+    ]
+  },
+  {
+    "Address": "Rua Dr Goncalo de Araujo 1",
+    "Catalog": [
+      {
+        "Metal": "silver",
+        "Count": 2
+      }
+    ]
+  }
+]
